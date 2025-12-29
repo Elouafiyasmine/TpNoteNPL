@@ -1,0 +1,36 @@
+{
+  "summary": {
+    "passed": 4,
+    "total": 4
+  },
+  "results": [
+    {
+      "name": "collect_patient",
+      "input": "Je m'appelle Yassine, j'ai 22 ans, j'habite Rabat, mon numéro est 0612345678",
+      "passed": true,
+      "missing": [],
+      "output_preview": "✅ Infos enregistrées. Quelle spécialité souhaitez-vous ?\n✅ Spécialité choisie: Généraliste\nD'accord, Yassine. Pour organiser votre rendez-vous, pourriez-vous me donner une date ou indiquer 'demain' ?\nBien sûr, Yassine. Pouvez-vous me dire la ville pour laquelle vous souhaitez connaître les prévisions météorologiques et la date ? Par exemple, Rabat, le 2023-10-15.\nD'accord, Yassine. Pour organiser votre rendez-vous avec un généraliste, pourriez-vous me donner une date ou indiquer 'demain' ? Cela "
+    },
+    {
+      "name": "choose_specialite",
+      "input": "Je veux un dentiste",
+      "passed": true,
+      "missing": [],
+      "output_preview": "Pour commencer, pourrais-tu me fournir ton nom, ta ville ainsi que ton numéro de téléphone ? Si tu as une adresse e-mail, n'hésite pas à la partager aussi. Je vais ensuite vérifier ces informations avant de procéder à leur enregistrement.\n✅ Spécialité choisie: Dentiste\nD'accord, pour l'instant, nous allons déterminer un créneau horaire avec vous. Pouvez-vous me dire si vous préférez un rendez-vous pour demain ou donner une autre date ?\nDésolé, mais je suis l'agent météo et non un assistant denti"
+    },
+    {
+      "name": "rdv_tomorrow",
+      "input": "Demain matin",
+      "passed": true,
+      "missing": [],
+      "output_preview": "Je suis désolé, mais il semble que vous n'avez pas fourni les informations nécessaires pour enregistrer vos données personnelles. Pour commencer, pourriez-vous me donner votre nom, votre âge, votre ville et votre numéro de téléphone (et votre adresse email si vous le souhaitez)? Veuillez assurer que le numéro de téléphone est correctement formaté.\nJe comprends que vous souhaitez identifier une spécialité médicale, mais les informations fournies ne permettent pas d'atteindre cet objectif car elle"
+    },
+    {
+      "name": "meteo",
+      "input": "Quelle est la météo à Rabat le 2025-12-20 ?",
+      "passed": true,
+      "missing": [],
+      "output_preview": "Je suis désolé, mais je ne peux pas fournir une information météorologique précise pour une date future comme le 2025-12-20. Les prévisions météorologiques les plus fiables couvrent généralement une période d'une à quelques semaines maximum.\n\nCependant, je peux vous aider avec des informations actuelles ou des prévisions à court terme pour Rabat si vous le souhaitez ! Pourriez-vous me dire quelle date vous intéresse ? Sinon, j'ai besoin de quelques informations personnelles pour continuer notre "
+    }
+  ]
+}

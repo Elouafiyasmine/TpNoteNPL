@@ -1,0 +1,15 @@
+{
+  "user": {
+    "age": 36,
+    "email": null,
+    "nom": "Samsung",
+    "telephone": "0703001215",
+    "ville": null
+  },
+  "'user'": {
+    "nom": "Yassine",
+    "age": "22",
+    "ville": "Casablanca",
+    "telephone": "0612345678"
+  }
+}

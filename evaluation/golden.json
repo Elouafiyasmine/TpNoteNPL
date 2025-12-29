@@ -1,0 +1,22 @@
+[
+  {
+    "name": "collect_patient",
+    "input": "Je m'appelle Yassine, j'ai 22 ans, j'habite Rabat, mon numéro est 0612345678",
+    "expected_contains": ["Infos enregistrées", "spécialité"]
+  },
+  {
+    "name": "choose_specialite",
+    "input": "Je veux un dentiste",
+    "expected_contains": ["dentiste"]
+  },
+  {
+    "name": "rdv_tomorrow",
+    "input": "Demain matin",
+    "expected_contains": ["créneau"]
+  },
+  {
+    "name": "meteo",
+    "input": "Quelle est la météo à Rabat le 2025-12-20 ?",
+    "expected_contains": ["météo", "Rabat"]
+  }
+]
